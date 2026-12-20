@@ -28,6 +28,10 @@ The session produced a grounded Phase 1 implementation baseline:
 - Langfuse web and AI Gateway health were confirmed by HTTP 200 responses.
 - OpenCode Go model access was verified with HTTP 200 using `gpt-5.6-luna`; the POC now uses the lower-cost `hy4-flash` model.
 - `hy4-flash` was tested as the lower-cost POC option and later selected after cost comparison. It returned HTTP 200 and honored the exact-output prompt in the final smoke test.
+- A reproducible Playwright/Allure campaign produces native 1920×1080 journey, service and master footage.
+- The master presentation carries a ten-chapter tracker with a dynamic chapter subtitle across all clips; the journey clip also carries an eight-step stage strip with step subtitles. Redundant 3-second title cards were removed.
+- `README.md` documents setup, APIs, E2E evidence and limitations, and embeds a full-length animated journey GIF linked to the MP4.
+- The project was initialized as a Git repository and pushed to `https://github.com/jeff-gitcode/langfuse-demo`.
 
 ## What We Learned
 
@@ -45,6 +49,19 @@ The session produced a grounded Phase 1 implementation baseline:
 12. OpenCode Go is usable through an OpenAI-compatible client, but Langfuse must receive custom usage and cost metadata explicitly for non-native providers.
 13. Missing evaluator results and critical regressions must fail quality gates rather than become silent passes.
 14. A POC is complete only after human gates approve the specification, implementation plan, evaluation, baseline and final coverage.
+15. Clarify where information must appear before implementing it. "Description for each slip" in an Allure report and a visible subtitle burned into a video are different deliverables; the user's correction drove the right design.
+16. A live tracker should be driven by recorded event times, not guessed equal segments. The journey test now writes `artifacts/journey-timing.json` from real step boundaries.
+17. Assertion-only steps can last milliseconds. Clamp on-screen display windows to a readable minimum without corrupting the truthful timing data.
+18. ffmpeg/libass ASS colours use `&HAABBGGRR`; an invalid 8-digit code silently falls back to the style colour. Verify rendered frames, not just generated ASS text — a "gray" code initially rendered white.
+19. ASS `\an8` centres text on its `pos` coordinate, which clips long left-positioned text. `\an7` anchors it top-left and preserves full descriptions.
+20. Long full titles collide in a horizontal strip. Use short display labels for the strip and keep full titles in the wrapped subtitle; wrap with `\\N` to avoid right-edge clipping.
+21. Once every clip has a dynamic chapter subtitle, a 3-second title card before each clip is redundant and adds ~30 seconds of dead time. Remove duplicate explanation layers.
+22. GitHub READMEs render images inline but do not inline-play local `.mp4`/`.webm`. An animated GIF (full duration, reduced fps/resolution) gives an inline moving preview; link it to the full-quality video.
+23. Initialize Git before claiming a commit. Verify `.env` is ignored, scan tracked files for real secrets, and add `.gitattributes` so Windows/Linux line-ending differences do not create churn.
+24. Generated vector-store data (`data/chromadb/`) belongs in `.gitignore`; it is recreated by document ingestion and should not be versioned.
+25. Subagent-driven work with separate spec-compliance and code-quality reviews caught real defects (wrong colour, clipped text, overlapping labels). Review loops are worth the extra passes.
+26. E2E flakiness from Langfuse event consistency and `networkidle` waits should be documented, not hidden; polling/verification and an occasional rerun are realistic for this stack.
+27. Campaigns regenerate videos and Allure results, so docs citing exact durations or result counts drift. Mark older evidence as historical and keep current-state claims tied to the latest validation summary.
 
 ## Decisions
 
@@ -60,6 +77,12 @@ The session produced a grounded Phase 1 implementation baseline:
 - Keep external deployment unapproved.
 - Keep secrets in `.env`, excluded from Git, and preserve placeholders in `.env.example`.
 - Do not present local reachability or a provider smoke test as complete POC implementation evidence.
+- Burn journey and chapter overlays into the video with timed ASS subtitles rather than changing the Streamlit UI.
+- Drive overlay state from test-recorded timings; keep the recorded JSON truthful and clamp only the display timeline.
+- Remove title cards once chapter subtitles make them redundant.
+- Use short strip labels plus full titles in wrapped subtitles for readability.
+- Commit source, docs and selected evidence to a public GitHub repository; keep `.env`, caches, auth state, Allure outputs and generated ChromaDB data ignored.
+- Embed a full-length animated journey GIF in the README and link to the full MP4.
 
 ## What Went Wrong
 
@@ -72,6 +95,14 @@ The session produced a grounded Phase 1 implementation baseline:
 - A named ChromaDB volume had readonly-database failures under the non-root container user.
 - Prompt seeding first used a host-side Docker DNS name and then hit an SDK return-field mismatch.
 - The events-only Langfuse deployment did not expose legacy trace/score read paths.
+- After the Streamlit indicator strip was removed as requested, the journey test still asserted its labels and failed until those stale assertions were removed.
+- Allure step descriptions alone did not satisfy the user; the visible explanation had to live in the master video itself.
+- The first "gray" ASS colour code silently rendered white because the code was malformed; only frame inspection exposed it.
+- Long ASS descriptions were clipped at the right edge and long chapter labels overlapped; readability required alignment, wrapping and short labels.
+- The master video initially included title cards that repeated the new dynamic subtitles, adding ~30 seconds of unnecessary runtime.
+- GitHub showed only a static poster for a local MP4; README video needed an animated GIF workaround.
+- The workspace had no Git repository when a commit/push was requested; initialization, secret scanning and line-ending rules were done first.
+- The `end-to-end-journey` test occasionally failed on cold runs from the default 30-second timeout or eventually-consistent observations; a warm rerun passed and the flake was documented.
 
 ## Reusable Patterns
 
@@ -86,10 +117,18 @@ The session produced a grounded Phase 1 implementation baseline:
 - Reset only named volumes or containers that belong to a failed POC setup; never delete shared infrastructure.
 - Use `docker compose ps` and health endpoints to distinguish a running container from a healthy container.
 - Update progress and checkpoint artifacts after each completed phase.
+- For video evidence, record timings at the source of the action and let the renderer consume them; do not derive state from fixed durations.
+- Validate visual output by extracting frames, not only by reading generated subtitle or manifest files.
+- Prefer short visual labels plus full text in a subtitle when a horizontal strip must stay readable.
+- Remove artifacts that duplicate a newer explanation layer instead of accumulating both.
+- Before the first commit, confirm the repository state, ignore secrets/generated data, and scan tracked files for key patterns.
+- For GitHub READMEs, use an animated GIF for inline motion and link to the full video file.
+- Label older campaign evidence as historical when durations and artifact sets change between runs.
 
 ## Environment State
 
-- Repository is not a Git repository.
+- Repository is a Git repository on branch `master`, pushed to `https://github.com/jeff-gitcode/langfuse-demo`.
+- `.gitignore` excludes `.env`, virtual environments, dependencies, caches, auth state, Allure outputs and generated `data/chromadb/`; `.gitattributes` normalizes line endings.
 - FastAPI, Streamlit, ChromaDB, LangChain, Langfuse, evaluation, experiment and CI artifacts exist.
 - Docker is available and the existing Langfuse 4.101.0 stack is running.
 - Langfuse web: HTTP 200 at `http://localhost:3000`.
@@ -103,6 +142,9 @@ The session produced a grounded Phase 1 implementation baseline:
 - The 50-case dataset is implemented; the complete baseline run and live LLM-as-a-Judge calibration remain pending.
 - Python 3.12.10, Docker 29.6.1 and Docker Compose v5.2.0 are available.
 - Provider credentials are not present in documentation or Git-tracked files.
+- `README.md` embeds the full-length animated journey GIF and links to the MP4/WebM and master presentation.
+- The final E2E campaign passed with a clip-only ~56 s master H264 1920×1080 video, ten described chapters and an eight-step journey overlay; `artifacts/validation-summary.json` status is `passed`.
+- The working tree is clean and all changes are pushed to GitHub.
 
 ## Next Steps
 
@@ -112,3 +154,5 @@ The session produced a grounded Phase 1 implementation baseline:
 - Execute and calibrate LLM-as-a-Judge if that follow-up work is requested.
 - Run all four experiments against the approved baseline.
 - Re-run quality gates and update `docs/progress.md`.
+- After any future campaign, refresh the README-linked video/GIF and mark superseded frame evidence as historical.
+- Keep generated ChromaDB data and Allure outputs out of Git; regenerate them with the documented commands.
