@@ -205,6 +205,18 @@ It runs preflight, deterministic seeding, direct POC/Langfuse checks, the
 continuous user journey, the presentation walkthrough, nine service scenes, video
 export, Allure attachment/report generation and artifact validation.
 
+### User journey video
+
+[![User journey: Streamlit → FastAPI → RAG/ChromaDB → OpenCode Go → Langfuse trace → feedback](artifacts/screenshots/user-journey.png)](artifacts/videos/end-to-end-journey.mp4)
+
+The continuous journey shows a synthetic policy question travelling from the
+Streamlit UI through FastAPI, RAG/ChromaDB retrieval and OpenCode Go generation,
+then appearing as a Langfuse trace with feedback.
+
+- [Play/download MP4](artifacts/videos/end-to-end-journey.mp4)
+- [Play/download WebM](artifacts/videos/end-to-end-journey.webm)
+- [Full described master presentation](artifacts/videos/langfuse-demo.mp4)
+
 Generated artifacts:
 
 | Path | Description |
