@@ -116,7 +116,7 @@
 - Targeted `npx playwright test tests/e2e/end-to-end-journey.spec.ts`: 2 passed.
 - `npm run demo:all`: passed; 16 Allure results, 10 native WebM/MP4 scene pairs, H264 1920×1080 master MP4; `artifacts/validation-summary.json` status `passed`.
 - `README.md`: regenerated with architecture, setup, configuration, API, E2E campaign, feature map, project layout, docs index and known limitations.
-- `docs/experience.md`: added lessons from the E2E/GitHub continuation session and corrected Git/environment notes.
+- `docs/experience.md`: added lessons from the E2E/GitHub continuation session, a dedicated prompt-management section, and corrected Git/environment notes.
 - Master presentation (final state): the ten clips from `fixtures/master-slides.json` are concatenated with no title-card segments; each clip is identified throughout playback by the ten-chapter tracker and chapter-description subtitle. The earlier 3-second cards (10 MP4 + 10 WebM under `artifacts/videos/cards/`) were removed as redundant; per-service clips unchanged.
 - Final campaign after master-card validation (historical, card-era): `npm run demo:all` passed with 16 Allure results, `masterSlideCount: 10`, `missing: []`, `mp4ResolutionVerified: true`, `allureVideoAttached: true`, `exposedSecrets: false`, H264 1920×1080 master MP4.
 - Journey flow overlay: `artifacts/journey-timing.json` records 8 ordered slide timings; `artifacts/videos/overlay/journey-overlay.{ass,mp4,webm}` burn a live eight-step strip (passed green, current red, remaining gray) plus a dynamic step-description subtitle into the journey segment only; service clips unchanged and all overlays retained after card removal; overlay and master MP4 verified H264 1920×1080.

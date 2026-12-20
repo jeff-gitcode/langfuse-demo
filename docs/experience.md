@@ -84,6 +84,31 @@ The session produced a grounded Phase 1 implementation baseline:
 - Commit source, docs and selected evidence to a public GitHub repository; keep `.env`, caches, auth state, Allure outputs and generated ChromaDB data ignored.
 - Embed a full-length animated journey GIF in the README and link to the full MP4.
 
+## Prompt Management
+
+Three prompt variants are defined in `app/prompts/prompt_service.py` and seeded
+into Langfuse as the managed prompt `rag-answer` with labels `v1`, `v2`, `v3` and
+`rag` (`scripts/seed_prompts.py`):
+
+| Version | Behaviour |
+| --- | --- |
+| `v1` | Basic answering: question only, concise answer, no retrieved context |
+| `v2` | Context-grounded answering: uses retrieved context and cites source names/document IDs |
+| `v3` | Context-grounded answering with explicit uncertainty handling when context is insufficient |
+
+- The application selects a variant with `PROMPT_VARIANT`; the default is `v3`.
+- `GET /prompts` reports the active variant and the available versions.
+- The active prompt version is written to the `llm-generation` observation metadata
+  and trace, so a completed answer can be traced back to the exact prompt.
+- Switching prompt versions does not require an application code change; it is a
+  configuration or Langfuse label change.
+- The approved Gate 3 baseline is `V3 + hy4-flash + Top-K 5 + temperature 0.0`.
+- Experiment A (V1 vs V2 vs V3) is planned and seeded but has not been executed.
+
+Lesson: record the prompt version on the trace rather than inferring it later, and
+keep the prompt templates outside business logic. Central prompt management plus
+trace-level version metadata is what makes prompt comparison and rollback possible.
+
 ## What Went Wrong
 
 - A duplicate Docker Compose startup was attempted after only checking the current project state, not the existing shared containers.
