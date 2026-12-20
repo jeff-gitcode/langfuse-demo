@@ -207,7 +207,7 @@ export, Allure attachment/report generation and artifact validation.
 
 ### User journey video
 
-[![Animated user journey preview: Streamlit → FastAPI → RAG/ChromaDB → OpenCode Go → Langfuse trace → feedback](artifacts/screenshots/user-journey.gif)](artifacts/videos/end-to-end-journey.mp4)
+[![Full animated user journey: Streamlit → FastAPI → RAG/ChromaDB → OpenCode Go → Langfuse trace → feedback](artifacts/screenshots/user-journey.gif)](artifacts/videos/end-to-end-journey.mp4)
 
 The continuous journey shows a synthetic policy question travelling from the
 Streamlit UI through FastAPI, RAG/ChromaDB retrieval and OpenCode Go generation,
