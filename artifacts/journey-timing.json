@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "id": "streamlit",
+      "start": 0,
+      "end": 4.628
+    },
+    {
+      "id": "fastapi",
+      "start": 4.628,
+      "end": 7.755
+    },
+    {
+      "id": "rag",
+      "start": 7.756,
+      "end": 7.758
+    },
+    {
+      "id": "chromadb",
+      "start": 7.762,
+      "end": 7.772
+    },
+    {
+      "id": "opencode",
+      "start": 7.772,
+      "end": 10.924
+    },
+    {
+      "id": "langfuse-trace",
+      "start": 10.924,
+      "end": 13.686
+    },
+    {
+      "id": "feedback",
+      "start": 13.686,
+      "end": 13.697
+    },
+    {
+      "id": "langfuse-ui",
+      "start": 13.698,
+      "end": 22.489
+    }
+  ]
+}

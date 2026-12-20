@@ -1,0 +1,14 @@
+name: Langfuse POC Evaluation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  evaluation:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v7
+      - run: uv python install 3.12
+      - run: uv sync --dev
+      - run: uv run pytest tests/unit/test_evaluation_dataset.py tests/unit/test_quality_gate.py -q

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "end-to-end-journey",
+    "title": "End-to-End Journey",
+    "description": "The user enters a synthetic company-policy question and a session ID, then follows it through FastAPI, RAG, ChromaDB, OpenCode Go, a Langfuse trace and user feedback."
+  },
+  {
+    "id": "dashboard",
+    "title": "Dashboard",
+    "description": "The dashboard scene shows a direct health check with traces, observations and cost/latency panels for the synthetic run."
+  },
+  {
+    "id": "tracing",
+    "title": "LLM Tracing",
+    "description": "The tracing scene opens a known trace whose rag-chat, retrieve-context and llm-generation observations are recorded."
+  },
+  {
+    "id": "sessions",
+    "title": "Session Tracking",
+    "description": "The sessions scene shows a synthetic session ID and the associated chat session row."
+  },
+  {
+    "id": "prompts",
+    "title": "Prompt Management",
+    "description": "The prompt scene lists seeded v1, v2 and v3 versions of the synthetic RAG prompt."
+  },
+  {
+    "id": "scores-feedback",
+    "title": "Scores and Feedback",
+    "description": "The scores scene shows a named evaluation score and thumbs feedback linked to a synthetic trace."
+  },
+  {
+    "id": "datasets",
+    "title": "Evaluation Datasets",
+    "description": "The datasets scene shows a seeded synthetic dataset with 50 evaluation cases."
+  },
+  {
+    "id": "experiments",
+    "title": "Experiment Comparison",
+    "description": "The experiments scene compares a baseline with a seeded experiment run on the synthetic dataset."
+  },
+  {
+    "id": "failed-trace",
+    "title": "Failed Trace Investigation",
+    "description": "The failed-trace scene investigates the seeded demo-error-trace fixture showing an ERROR status."
+  },
+  {
+    "id": "agent",
+    "title": "Agent Observability",
+    "description": "The agent scene shows the seeded demo-agent-workflow trace together with its tool-call observations."
+  }
+]

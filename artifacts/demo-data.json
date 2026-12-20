@@ -1,0 +1,186 @@
+{
+  "runId": "langfuse-e2e-v1",
+  "projectId": "crewai-demo",
+  "sessionId": "demo-session-main",
+  "chatTraceIds": [
+    "aa79cfff6b586d1bcf4513fe38048031",
+    "e4c470fdda6dc82257316239bc2d8afb",
+    "239b4caa11b16887c95aa6b815bfdcab",
+    "0dd999bfcd522ef3d5d793caf3463372",
+    "19a3bf61e53d7514b71b72cb6613ebb8",
+    "7661bea1816740e961e10f2abe7a80c4",
+    "dbba66ac7390a291c5462039cdd20d80",
+    "f9f322e7236bc74b26c5f128225866d1",
+    "dd99275bf2c1153636baaa7f820524e6",
+    "8c85dc0d00bd470c7d432f4a6e7bfbf6"
+  ],
+  "failedTraceId": "7459ac38c2d631213ed6cec9d9fda03f",
+  "failedTraceName": "demo-error-trace",
+  "agentTraceId": "91ddce0d269a03c13de4cf3c6edfa143",
+  "agentTraceName": "demo-agent-workflow",
+  "promptName": "rag-answer",
+  "promptVersions": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "promptVersionsInLangfuse": {
+    "v1": 3,
+    "v2": 4,
+    "v3": 5
+  },
+  "datasetName": "langfuse-e2e-dataset-v1",
+  "datasetItemCount": 50,
+  "experimentName": "langfuse-e2e-experiment-v1",
+  "feedbackTraceId": "aa79cfff6b586d1bcf4513fe38048031",
+  "scoreNames": [
+    "user_feedback",
+    "correctness",
+    "abstention",
+    "retrieval_recall"
+  ],
+  "agentSearches": [
+    {
+      "tool": "search_documents",
+      "results": [
+        {
+          "document_id": "remote-work-policy-0",
+          "source": "remote-work-policy.md",
+          "text": "# Remote Work Policy Employees may work remotely up to three days each week. Remote work requires manager approval and a secure company network connection. Personal devices must use approved endpoint protection."
+        },
+        {
+          "document_id": "leave-policy-0",
+          "source": "leave-policy.md",
+          "text": "# Leave Policy Employees receive 20 days of annual leave per year. Leave requests must be submitted at least 10 working days before the first leave day. Managers must approve leave requests within five working days."
+        },
+        {
+          "document_id": "expense-policy-0",
+          "source": "expense-policy.md",
+          "text": "# Expense Policy Routine meal expenses must be submitted within 30 days. The standard meal limit is 50 currency units per person. Exceptions require a manager and finance approval."
+        }
+      ]
+    },
+    {
+      "tool": "search_documents",
+      "results": [
+        {
+          "document_id": "leave-policy-0",
+          "source": "leave-policy.md",
+          "text": "# Leave Policy Employees receive 20 days of annual leave per year. Leave requests must be submitted at least 10 working days before the first leave day. Managers must approve leave requests within five working days."
+        },
+        {
+          "document_id": "remote-work-policy-0",
+          "source": "remote-work-policy.md",
+          "text": "# Remote Work Policy Employees may work remotely up to three days each week. Remote work requires manager approval and a secure company network connection. Personal devices must use approved endpoint protection."
+        },
+        {
+          "document_id": "expense-policy-0",
+          "source": "expense-policy.md",
+          "text": "# Expense Policy Routine meal expenses must be submitted within 30 days. The standard meal limit is 50 currency units per person. Exceptions require a manager and finance approval."
+        }
+      ]
+    },
+    {
+      "tool": "search_documents",
+      "results": [
+        {
+          "document_id": "expense-policy-0",
+          "source": "expense-policy.md",
+          "text": "# Expense Policy Routine meal expenses must be submitted within 30 days. The standard meal limit is 50 currency units per person. Exceptions require a manager and finance approval."
+        },
+        {
+          "document_id": "remote-work-policy-0",
+          "source": "remote-work-policy.md",
+          "text": "# Remote Work Policy Employees may work remotely up to three days each week. Remote work requires manager approval and a secure company network connection. Personal devices must use approved endpoint protection."
+        },
+        {
+          "document_id": "leave-policy-0",
+          "source": "leave-policy.md",
+          "text": "# Leave Policy Employees receive 20 days of annual leave per year. Leave requests must be submitted at least 10 working days before the first leave day. Managers must approve leave requests within five working days."
+        }
+      ]
+    }
+  ],
+  "verifiedTraces": [
+    {
+      "traceId": "aa79cfff6b586d1bcf4513fe38048031",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "e4c470fdda6dc82257316239bc2d8afb",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "239b4caa11b16887c95aa6b815bfdcab",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "0dd999bfcd522ef3d5d793caf3463372",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "19a3bf61e53d7514b71b72cb6613ebb8",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "7661bea1816740e961e10f2abe7a80c4",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "dbba66ac7390a291c5462039cdd20d80",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "f9f322e7236bc74b26c5f128225866d1",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "dd99275bf2c1153636baaa7f820524e6",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    },
+    {
+      "traceId": "8c85dc0d00bd470c7d432f4a6e7bfbf6",
+      "observationNames": [
+        "llm-generation",
+        "rag-chat",
+        "retrieve-context"
+      ]
+    }
+  ]
+}

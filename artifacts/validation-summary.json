@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "missing": [],
+  "screenshots": [
+    "dashboard-service.png",
+    "langfuse-authenticated.png",
+    "langfuse-dashboard-final.png",
+    "langfuse-project-dashboard.png",
+    "langfuse-prompts.png",
+    "langfuse-recon.png",
+    "langfuse-traces.png",
+    "tracing-service.png"
+  ],
+  "allureResultCount": 21,
+  "masterSlideCount": 10,
+  "masterOverlayChapters": 10,
+  "journeyTimingSlides": 8,
+  "mp4ResolutionVerified": true,
+  "allureVideoAttached": true,
+  "webmBytes": 4624403,
+  "mp4Bytes": 3173991,
+  "exposedSecrets": false
+}

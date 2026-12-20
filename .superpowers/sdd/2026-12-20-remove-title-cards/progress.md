@@ -1,0 +1,8 @@
+# SDD ledger — plan: docs/plans/2026-12-20-remove-title-cards.md
+
+Execution mode: subagent-driven-development (same session). No Git repository exists; no commit ranges.
+
+- Task 1: complete — `tests/e2e/media-package.spec.ts` now asserts 10 clip-only concat entries and full titles in ASS; spec reviewer compliant, quality reviewer approved. Evidence: new test failed on current 20 card-containing entries; typecheck passed.
+- Task 2: complete — `scripts/export-video.ts` no longer renders cards; concat lists are 10 clips only; chapter windows use probed clip durations; stale cards dir removed. Spec reviewer compliant, quality reviewer approved. Evidence: typecheck passed, `npm run demo:export` passed with master H264 1920×1080 60.64 s / WebM VP9, media test 5 passed, cards dir absent, frames show overlays unchanged. Validator/docs still reference cards until Task 3.
+- Task 3: complete — validator no longer requires cards; docs updated and three low-severity accuracy fixes applied; full campaign passed first attempt. Spec reviewer compliant, quality reviewer approved. Evidence: `npm run demo:all` passed, status passed, missing [], masterSlideCount 10, journeyTimingSlides 8, masterOverlayChapters 10, H264 1920×1080, no secrets; no cards dir; 10-entry clip-only concat lists; frames at sections 1/2/10 readable.
+- Final review: READY — whole-implementation reviewer confirmed clip-only concat lists, ASS-window/burn/validator/test consistency, no `cards/` requirements, historical doc claims labelled, no secrets, H264/VP9 1920×1080 master 56.36 s, typecheck / demo:validate / media test passing. No Git repository exists; no branch or PR applies.

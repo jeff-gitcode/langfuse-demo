@@ -1,0 +1,26 @@
+name: Langfuse POC E2E Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  e2e:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run install:browsers
+      - run: npm run demo:all
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: langfuse-e2e-artifacts
+          path: |
+            artifacts/
+            allure-report/
+            allure-results/
+            test-results/
+          if-no-files-found: warn

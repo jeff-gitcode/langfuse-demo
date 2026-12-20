@@ -1,0 +1,8 @@
+# SDD ledger — plan: docs/plans/2026-12-20-master-presentation-slide-descriptions.md
+
+Execution mode: subagent-driven-development (same session). No Git repository exists, so no commit ranges; this ledger records task state and evidence.
+
+- Task 1: complete — `fixtures/master-slides.json` + failing card test in `tests/e2e/media-package.spec.ts`. Spec reviewer: compliant. Code-quality reviewer: approved (minor nits only). Evidence: `npx playwright test tests/e2e/media-package.spec.ts` → new test failed on missing `artifacts/videos/cards/end-to-end-journey.mp4`; `npm run typecheck` → passed.
+- Task 2: complete — `scripts/export-video.ts` renders 10 described cards and interleaves them into both masters. Spec reviewer: compliant. Code-quality reviewer: approved (minor nits only). Evidence: `npm run demo:export` passed with master 1920×1080 H264, 10 MP4 + 10 WebM cards; `npx playwright test tests/e2e/media-package.spec.ts` → 3 passed; typecheck passed.
+- Task 3: complete — validator requires all cards and reports `masterSlideCount`; docs updated; full campaign passed. Spec reviewer: compliant. Code-quality reviewer: approved (minor nits only). Evidence: `npm run demo:all` exit 0, `artifacts/validation-summary.json` status passed, missing [], masterSlideCount 10, H264 1920×1080, allure video attached, no exposed secrets; media test 3 passed; typecheck passed.
+- Final review: READY — whole-implementation reviewer confirmed all 10 cards and master concat order, no secret leakage, prior journey work intact, and typecheck / demo:validate / media test passing. No Git repository exists, so there is no branch to merge or PR; the work remains in the working tree.

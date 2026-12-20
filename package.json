@@ -1,0 +1,46 @@
+{
+  "name": "langfuse-demo",
+  "version": "1.0.0",
+  "description": "A Python RAG Knowledge Assistant POC demonstrating Langfuse tracing, prompt management, evaluation and experimentation.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "codegen": "playwright codegen",
+    "install:browsers": "playwright install chromium",
+    "mcp": "npx -y @playwright/mcp@latest",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "demo:preflight": "tsx scripts/preflight.ts",
+    "demo:seed": "tsx scripts/e2e/run-demo-fixture.ts",
+    "demo:test": "playwright test tests/e2e/langfuse-demo.spec.ts",
+    "demo:record": "playwright test tests/e2e/langfuse-demo.spec.ts",
+    "demo:report": "allure generate allure-results --clean -o allure-report",
+    "demo:export": "tsx scripts/export-video.ts",
+    "demo:validate": "tsx scripts/validate-artifacts.ts",
+    "demo:attach": "tsx scripts/attach-e2e-artifacts.ts",
+    "demo:all": "tsx scripts/run-demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure": "^3.34.1",
+    "allure-js-commons": "^3.16.0",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

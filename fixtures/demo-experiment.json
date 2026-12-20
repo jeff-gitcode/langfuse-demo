@@ -1,0 +1,6 @@
+{
+  "experimentName": "langfuse-e2e-experiment-v1",
+  "datasetName": "langfuse-e2e-dataset-v1",
+  "datasetItemCount": 50,
+  "approvedBaseline": "V3 + hy4-flash + Top-K 5 + temperature 0.0"
+}

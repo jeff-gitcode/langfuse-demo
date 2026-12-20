@@ -1,0 +1,42 @@
+[
+  {
+    "id": "streamlit",
+    "title": "Streamlit",
+    "description": "The user enters a synthetic company-policy question and a session ID."
+  },
+  {
+    "id": "fastapi",
+    "title": "FastAPI",
+    "description": "The chat request is validated and routed through the RAG service."
+  },
+  {
+    "id": "rag",
+    "title": "RAG",
+    "description": "The question and retrieved policy context are assembled into a grounded prompt."
+  },
+  {
+    "id": "chromadb",
+    "title": "ChromaDB",
+    "description": "The retrieval service embeds the question and finds relevant policy documents."
+  },
+  {
+    "id": "opencode",
+    "title": "OpenCode Go",
+    "description": "The configured model generates the answer from retrieved context."
+  },
+  {
+    "id": "langfuse-trace",
+    "title": "Langfuse Trace",
+    "description": "A rag-chat trace links retrieval, generation, usage and latency observations."
+  },
+  {
+    "id": "feedback",
+    "title": "User Feedback",
+    "description": "The user submits thumbs feedback that is associated with the trace."
+  },
+  {
+    "id": "langfuse-ui",
+    "title": "Langfuse UI",
+    "description": "The user opens the trace, sessions, prompts, scores, datasets, experiments, agent and failed-trace views."
+  }
+]

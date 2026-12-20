@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,34,&H00FFFFFF&,&H000000FF&,&H00000000&,&H00000000&,0,0,0,0,100,100,0,0,1,2,0,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H000000FF&}1 Journey
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H00808080&}2 Dashboard
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H00808080&}3 Tracing
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H00808080&}4 Sessions
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H00808080&}5 Prompts
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H00808080&}6 Scores
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:00.00,0:00:24.56,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}End-to-End Journey — The user enters a synthetic company-policy question and a session ID, then\Nfollows it through FastAPI, RAG, ChromaDB, OpenCode Go, a Langfuse trace and user feedback.
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H000000FF&}2 Dashboard
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H00808080&}3 Tracing
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H00808080&}4 Sessions
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H00808080&}5 Prompts
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H00808080&}6 Scores
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:24.56,0:00:28.24,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Dashboard — The dashboard scene shows a direct health check with traces, observations and\Ncost/latency panels for the synthetic run.
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H000000FF&}3 Tracing
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H00808080&}4 Sessions
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H00808080&}5 Prompts
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H00808080&}6 Scores
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:28.24,0:00:33.44,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}LLM Tracing — The tracing scene opens a known trace whose rag-chat, retrieve-context and\Nllm-generation observations are recorded.
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H000000FF&}4 Sessions
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H00808080&}5 Prompts
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H00808080&}6 Scores
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:33.44,0:00:36.88,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Session Tracking — The sessions scene shows a synthetic session ID and the associated chat session\Nrow.
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H000000FF&}5 Prompts
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H00808080&}6 Scores
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:36.88,0:00:40.04,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Prompt Management — The prompt scene lists seeded v1, v2 and v3 versions of the synthetic RAG\Nprompt.
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H0000FF00&}5 Prompts
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H000000FF&}6 Scores
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H00808080&}7 Datasets
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:40.04,0:00:43.48,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Scores and Feedback — The scores scene shows a named evaluation score and thumbs feedback linked to\Na synthetic trace.
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H0000FF00&}5 Prompts
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H0000FF00&}6 Scores
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H000000FF&}7 Datasets
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H00808080&}8 Experiments
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:43.48,0:00:46.24,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Evaluation Datasets — The datasets scene shows a seeded synthetic dataset with 50 evaluation cases.
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H0000FF00&}5 Prompts
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H0000FF00&}6 Scores
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H0000FF00&}7 Datasets
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H000000FF&}8 Experiments
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H00808080&}9 Failed trace
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:46.24,0:00:49.40,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Experiment Comparison — The experiments scene compares a baseline with a seeded experiment run on\Nthe synthetic dataset.
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H0000FF00&}5 Prompts
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H0000FF00&}6 Scores
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H0000FF00&}7 Datasets
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H0000FF00&}8 Experiments
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H000000FF&}9 Failed trace
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H00808080&}10 Agent
+Dialogue: 0,0:00:49.40,0:00:52.52,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Failed Trace Investigation — The failed-trace scene investigates the seeded demo-error-trace fixture\Nshowing an ERROR status.
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(70,18)\fs20\b1\c&H0000FF00&}1 Journey
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(255,18)\fs20\b1\c&H0000FF00&}2 Dashboard
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(440,18)\fs20\b1\c&H0000FF00&}3 Tracing
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(625,18)\fs20\b1\c&H0000FF00&}4 Sessions
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(810,18)\fs20\b1\c&H0000FF00&}5 Prompts
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(995,18)\fs20\b1\c&H0000FF00&}6 Scores
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(1180,18)\fs20\b1\c&H0000FF00&}7 Datasets
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(1365,18)\fs20\b1\c&H0000FF00&}8 Experiments
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(1550,18)\fs20\b1\c&H0000FF00&}9 Failed trace
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an8\pos(1735,18)\fs20\b1\c&H000000FF&}10 Agent
+Dialogue: 0,0:00:52.52,0:00:56.36,Default,,0,0,0,,{\an7\pos(40,75)\fs26\c&H00FFFFFF&}Agent Observability — The agent scene shows the seeded demo-agent-workflow trace together with its\Ntool-call observations.

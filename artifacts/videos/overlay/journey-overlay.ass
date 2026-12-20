@@ -1,0 +1,85 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,34,&H00FFFFFF&,&H000000FF&,&H00000000&,&H00000000&,0,0,0,0,100,100,0,0,1,2,0,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H000000FF&}1 Streamlit
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H00808080&}2 FastAPI
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H00808080&}3 RAG
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H00808080&}4 ChromaDB
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H00808080&}5 OpenCode Go
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H00808080&}6 Langfuse Trace
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:00.00,0:00:04.63,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The user enters a synthetic company-policy question and a session ID.
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H000000FF&}2 FastAPI
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H00808080&}3 RAG
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H00808080&}4 ChromaDB
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H00808080&}5 OpenCode Go
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H00808080&}6 Langfuse Trace
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:04.63,0:00:07.76,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The chat request is validated and routed through the RAG service.
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H000000FF&}3 RAG
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H00808080&}4 ChromaDB
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H00808080&}5 OpenCode Go
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H00808080&}6 Langfuse Trace
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:07.76,0:00:08.96,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The question and retrieved policy context are assembled into a grounded prompt.
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H0000FF00&}3 RAG
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H000000FF&}4 ChromaDB
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H00808080&}5 OpenCode Go
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H00808080&}6 Langfuse Trace
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:08.96,0:00:10.16,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The retrieval service embeds the question and finds relevant policy documents.
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H0000FF00&}3 RAG
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H0000FF00&}4 ChromaDB
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H000000FF&}5 OpenCode Go
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H00808080&}6 Langfuse Trace
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:10.16,0:00:11.36,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The configured model generates the answer from retrieved context.
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H0000FF00&}3 RAG
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H0000FF00&}4 ChromaDB
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H0000FF00&}5 OpenCode Go
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H000000FF&}6 Langfuse Trace
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H00808080&}7 User Feedback
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:11.36,0:00:13.69,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}A rag-chat trace links retrieval, generation, usage and latency observations.
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H0000FF00&}3 RAG
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H0000FF00&}4 ChromaDB
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H0000FF00&}5 OpenCode Go
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H0000FF00&}6 Langfuse Trace
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H000000FF&}7 User Feedback
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H00808080&}8 Langfuse UI
+Dialogue: 0,0:00:13.69,0:00:14.89,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The user submits thumbs feedback that is associated with the trace.
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(120,130)\fs30\b1\c&H0000FF00&}1 Streamlit
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(345,130)\fs30\b1\c&H0000FF00&}2 FastAPI
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(570,130)\fs30\b1\c&H0000FF00&}3 RAG
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(795,130)\fs30\b1\c&H0000FF00&}4 ChromaDB
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(1020,130)\fs30\b1\c&H0000FF00&}5 OpenCode Go
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(1245,130)\fs30\b1\c&H0000FF00&}6 Langfuse Trace
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(1470,130)\fs30\b1\c&H0000FF00&}7 User Feedback
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an8\pos(1695,130)\fs30\b1\c&H000000FF&}8 Langfuse UI
+Dialogue: 0,0:00:14.89,0:00:22.49,Default,,0,0,0,,{\an7\pos(40,185)\fs34\c&H00FFFFFF&}The user opens the trace, sessions, prompts, scores, datasets, experiments, agent and failed-trace views.
