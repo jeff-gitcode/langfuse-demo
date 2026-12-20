@@ -9,3 +9,4 @@ playwright-report/
 allure-results/
 allure-report/
 playwright/.auth/
+data/chromadb/
